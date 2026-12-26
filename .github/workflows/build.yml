@@ -25,8 +25,7 @@ jobs:
               exit 1
             fi
             echo "Project found at: $SRC"
-            shopt -s dotglob
-            mv "$SRC"/* .
+            cp -a "$SRC"/. .
           fi
           echo "Final repo root:"
           ls -la
